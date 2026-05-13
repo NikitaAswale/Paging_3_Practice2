@@ -6,7 +6,7 @@ import kotlin.jvm.java
 
 object RetrofitObject {
 
-    private const val BASE_URL = "https://rickandmortyapi.com/api"
+    private const val BASE_URL = "https://rickandmortyapi.com/api/"
 
     val retrofit: APIService = Retrofit.Builder()
         .baseUrl(BASE_URL)
